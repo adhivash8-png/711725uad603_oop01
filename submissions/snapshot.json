@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T08:56:30Z",
+  "generated_at": "2026-12-17T08:57:43Z",
   "installation_id": "4d8a3292-f46c-45cd-a3e4-8c81db21652f",
   "integrity_flags": [],
-  "log_head_hash": "326444ca10e44dc764bcc6225ab668e2c57e5c792a7dc30e3dde5c3b076489aa",
-  "log_head_seq": 98,
-  "previous_commit": "169726d6c2267ee31e499b7a4dcd68b87cda76b8",
-  "previous_snapshot_hash": "c731031fe0d1e93a891a43d66c45858072cc8a9579e8ed681afb5301308b2c91",
+  "log_head_hash": "305d134e103d3cf8f37890ed7cab4ddffe7a01c19dbe368a4d43f76556429445",
+  "log_head_seq": 100,
+  "previous_commit": "1323d9ec370f52731320ba17196c8fb23c7627b1",
+  "previous_snapshot_hash": "42c9f6caedecd38d8090c36eb1a282b54d598479d271a5895d6e0580f7d9f30f",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "75e111ea-6fa8-4eaa-bb61-be488e7205f2",
+  "snapshot_id": "229bb0de-46b6-4aa6-8562-9eb17b54c559",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -777,18 +777,21 @@
           },
           {
             "activity_id": "m6-version",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 2,
+            "best_score": {
+              "max": 2,
+              "score": 2
+            },
+            "passed": true
           }
         ],
-        "activities_passed": 2,
+        "activities_passed": 3,
         "activities_total": 17,
         "best_assessment": null,
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 337
+    "xp_total": 342
   },
   "work_files": [
     "work/m1-classes-objects/m1-bank-account.py",
@@ -807,6 +810,7 @@
     "work/m5-dunder-methods/m5-fix-hash.py",
     "work/m5-dunder-methods/m5-playlist.py",
     "work/m5-dunder-methods/m5-vector.py",
-    "work/m6-advanced/m6-fix-default.py"
+    "work/m6-advanced/m6-fix-default.py",
+    "work/m6-advanced/m6-version.py"
   ]
 }
